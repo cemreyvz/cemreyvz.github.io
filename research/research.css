@@ -62,3 +62,9 @@ figcaption{font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--i
 
 /* Placeholders: delete the "todo" class from an element once its text is written. */
 .todo{color:var(--amber) !important; font-style:italic;}
+
+.pub-link{
+  display:inline-block; margin-top:18px;
+  font-family:'IBM Plex Mono', monospace; font-size:13px; color:var(--accent, var(--teal)); text-decoration:none;
+}
+.pub-link:hover{text-decoration:underline;}
